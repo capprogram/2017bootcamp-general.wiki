@@ -15,3 +15,7 @@ Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python G
 [Linux tutorial](https://github.com/galastrostats/general/blob/master/linux.md)
 
 After completing the linux tutorial, you should make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold the rest of your boot camp work. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any linux machine in Hell's Kitchen (the astro computing lab), or if these machines are not powerful enough, feel free to ssh into stardust.astro.unc.edu.
+
+## Editing: (note both vi and emacs are pre-installed under linux)    
+[vi](https://github.com/galastrostats/general/blob/master/vi.md) Even if you prefer emacs or another programming editor, you should learn the basics of vi, because you may sometimes find yourself using vi "by accident" in git or linux software.
+[emacs](https://www.gnu.org/software/emacs/download.html) Optionally install emacs for Windows or Mac and run the built-in tutorial in the emacs help menu.
