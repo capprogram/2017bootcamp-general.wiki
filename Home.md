@@ -8,7 +8,7 @@ Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python G
 > python library (astroML) and python codes to make book figures [here](http://www.astroml.org)
 
 ## Basics:    
-[Wireless access for your laptop](https://help.unc.edu/help/connecting-to-the-unc-wireless-network/)
+[Wireless access for your laptop](https://help.unc.edu/help/connecting-to-the-unc-wireless-network/)    
 [Git prep](https://github.com/capprogram/2017bootcamp-general/blob/master/git-prep.md)
 
 ## Linux:
