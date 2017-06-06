@@ -8,4 +8,4 @@ Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python G
 > python library (astroML) and python codes to make book figures [here](http://www.astroml.org)
 
 ## Basics:    
-[Git Setup](git-setup.md)
+[Git Setup](https://github.com/capprogram/2017bootcamp-general/blob/master/git-setup.md)
