@@ -1,6 +1,6 @@
 # Welcome to the 2017bootcamp-general wiki!
 
-## _Tutorials and materials will be organized here._
+## _Information and materials will be organized here._
 
 ## Textbook:   
 Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python Guide for the Analysis of Survey Data   
