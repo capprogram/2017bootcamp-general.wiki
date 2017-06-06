@@ -2,7 +2,7 @@
 
 ## Tutorials and materials will be organized here.
 
-1) Textbook: 
-Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python Guide for the Analysis of Survey Data
+1) Textbook:   
+  Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python Guide for the Analysis of Survey Data
   * free download from [UNC Libraries](http://library.unc.edu): search on "Ivezic"
-  * astroml python library and python codes that generate all figures [here](http://www.astroml.org)
+  * associated python library (astroML) and python codes to make book figures [here](http://www.astroml.org)
