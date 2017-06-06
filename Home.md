@@ -14,4 +14,4 @@ Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python G
 ## Linux:
 [Linux tutorial](https://github.com/galastrostats/general/blob/master/linux.md)
 
-After completing the linux tutorial, make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold the rest of your boot camp work. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any linux machine in Hell's Kitchen (the astro computing lab), or if these machines are not powerful enough, feel free to ssh into blarney.castle.unc.edu, edinburgh.castle.unc.edu, or stardust.astro.unc.edu.
+After completing the linux tutorial, make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold the rest of your boot camp work. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any linux machine in Hell's Kitchen (the astro computing lab), or if these machines are not powerful enough, feel free to ssh into stardust.astro.unc.edu.
