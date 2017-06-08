@@ -29,5 +29,6 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 * [Programming tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/python-tutorial.md)    
 * Browse Chapters 1 of the AstroML textbook (reading 1.6 more closely) and download/play with the code for Figs. 1.9-1.12       
 * Read Appendix A of the AstroML textbook and try out the commands; browse Chapter 2 and take some time to study the vectorization example on pp. 54-56 to reconstruct why it works    
+* Debug and speed up this [template code](https://github.com/capprogram/2017bootcamp-general/blob/master/templatecode.py) consulting these [Programming Best Practices](https://github.com/capprogram/2017bootcamp-general/blob/master/bestpractices.md) -- the pdb package isn't necessary for such a short code, but try it out just to see how it works
 ___
 
