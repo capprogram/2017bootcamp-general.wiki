@@ -5,7 +5,7 @@
 ## Textbook:   
 Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python Guide for the Analysis of Survey Data   
 > free download from [UNC Libraries](http://library.unc.edu): search on "Ivezic"   
-> python library (astroML) and python codes to make book figures [here](http://www.astroml.org)
+> python library (astroML) and python codes to make the book figures [here](http://www.astroml.org)
 
 ## Basics:    
 [Wireless access for your laptop](https://help.unc.edu/help/connecting-to-the-unc-wireless-network/)    
@@ -13,7 +13,7 @@ Statistics, Data Mining, and Machine Learning in Astronomy: A Practical Python G
 
 ## Linux:
 [Linux tutorial](https://github.com/galastrostats/general/blob/master/linux.md)    
-After completing the linux tutorial, you should make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold the rest of your boot camp work. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any linux machine in Hell's Kitchen (the astro computing lab), or if these machines are not powerful enough, feel free to ssh into stardust.astro.unc.edu.
+After completing the linux tutorial, you should make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold the rest of your boot camp work. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any linux machine in Hell's Kitchen (the astro computing lab), or if these machines are not powerful enough, feel free to ssh into stardust.astro.unc.edu or blarney.castle.unc.edu.
 
 ## Plain-Text Editing: 
 [vi installation and tutorial](https://github.com/galastrostats/general/blob/master/vi.md)     
@@ -22,4 +22,12 @@ Even if you prefer emacs or another programming editor, you should learn the bas
 Emacs is the primary alternative to vi and there are long arguments about which is better. Optionally install emacs for Windows or Mac and run the built-in tutorial in the emacs help menu. (FWIW, your instructor uses emacs.)
 
 ## Version Control:
-[Git and GitHub Tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/git-tutorial/00-contents.md)
+[Git and GitHub tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/git-tutorial/00-contents.md)
+
+## Python:    
+* [Anaconda installation and basic data analysis tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/python-data-analysis.md)    
+* Browse Chapters 1-2 of the AstroML textbook (reading 1.6 more closely) and download/play with the code for Figs. 1.9-1.12    
+* [Programming tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/python-tutorial.md)    
+* Read Appendix A of the AstroML textbook and actually try out the commands    
+___
+
