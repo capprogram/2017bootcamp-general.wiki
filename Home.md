@@ -26,8 +26,8 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 
 ## Python:    
 * [Anaconda installation and basic data analysis tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/python-data-analysis.md)    
-* Browse Chapters 1-2 of the AstroML textbook (reading 1.6 more closely) and download/play with the code for Figs. 1.9-1.12    
 * [Programming tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/python-tutorial.md)    
-* Read Appendix A of the AstroML textbook and actually try out the commands    
+* Browse Chapters 1 of the AstroML textbook (reading 1.6 more closely) and download/play with the code for Figs. 1.9-1.12       
+* Read Appendix A of the AstroML textbook and try out the commands; browse Chapter 2 and take some time to study the vectorization example on pp. 54-56 to reconstruct why it works    
 ___
 
