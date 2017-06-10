@@ -36,7 +36,7 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 * Optional: Check out the [10 Minutes to pandas](http://pandas.pydata.org/pandas-docs/version/0.15.2/10min.html) guide to see if you'd like to learn more about this powerful data manipulation package. If you've learned about jupyter notebooks, you can play with some useful pandas commands in [this pandas tutorial notebook](https://github.com/galastrostats/general/blob/master/pandas_tutorial.ipynb) (again, right-click on raw and "save as" to get the actual notebook file so you can run it yourself; you'll also need [this input file](https://github.com/galastrostats/general/blob/master/ECO_DR1_withradec.csv)).
 
 ## Basic Statistics
-### Probabilities and their Distributions, Random Sampling, Uncertainties, and Confidence Intervals
+### Laws of Probability, Probability Distributions, Random Sampling, Uncertainties, and Confidence Intervals
 * For background, look at these [basic statistics slides](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsI.pdf), Chapter 3 of the textbook, and this [commentary on the p-value crisis](http://www.dcscience.net/2014/03/24/on-the-hazards-of-significance-testing-part-2-the-false-discovery-rate-or-how-not-to-make-a-fool-of-yourself-with-p-values/)    
 * Complete this [Monte Carlo Methods tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/MonteCarloTutorial/MonteCarloMethodsTutorial.md), including examples involving confidence intervals, determining areas, and inverse transform sampling (as discussed in Section 3.7 and Fig. 3.25 of the textbook)    
 ### Testing for Correlations    
