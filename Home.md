@@ -38,7 +38,7 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 ## Intro to Statistics, Probability, and Distributions
 * For background, look at these [basic statistics slides](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsI.pdf), Chapter 3 of the textbook, and this [commentary on the p-value crisis](http://www.dcscience.net/2014/03/24/on-the-hazards-of-significance-testing-part-2-the-false-discovery-rate-or-how-not-to-make-a-fool-of-yourself-with-p-values/)
 * Complete this [Monte Carlo Methods tutorial](https://github.com/galastrostats/MonteCarloTutorial/blob/master/MonteCarloMethodsTutorial.md), including examples involving confidence intervals, determining areas, and inverse transform sampling (as discussed in Section 3.7 and Fig. 3.25 of the textbook)
-* Review these additional [slides on correlation tests](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsII.pdf)
+* Review these additional [slides on correlation tests](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsII.pdf), a special case of hypothesis tests
 * Download this [code](https://github.com/capprogram/2017bootcamp-general/blob/master/correlation-test-demo-tutorial.py) and this [input file](https://github.com/capprogram/2017bootcamp-general/blob/master/anscombe.txt), then uncomment and run each code block sequentially to compare the Spearman Rank and Pearson Correlation Tests. Add the code necessary to include Kendall's tau in the comparison (solution [here](https://github.com/capprogram/2017bootcamp-general/blob/master/correlation-test-demo-tutorial-filled.py)).
 ___
 
