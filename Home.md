@@ -48,6 +48,6 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 This is a complicated topic (!) and we'll take it one step at a time. Most people are vaguely familiar with frequentist methods for fitting functions to data, but haven't really thought deeply about them. We'll dig into these first, then look at how Bayesian methods differ.    
 * Review these [slides on chi-squared values and maximum likelihood fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsIII_1.pdf).    
 * Scientists often describe fitting as "minimizing Chi-Squared" and use the "reduced Chi-Squared" (the minimized value of Chi-Squared normalized by the number of degrees of freedom) as an estimate of goodness of fit. This makes statisticians cringe. To gain a statistician's appreciation of Chi-Squared as a _probability distribution_, complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2017bootcamp-general/blob/master/InterpretingChi2.md), which involves generating and fitting fake data using the parameter-free function y=1/x.
-* Complete this [Tutorial on Frequentist Parameter Estimation by Model Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/frequentist_paramfitting_tutorial.md).
+* Complete this [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/frequentist_paramfitting_tutorial.md).
 ___
 
