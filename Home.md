@@ -43,6 +43,6 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 * Review these additional [slides on correlation tests](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsII.pdf), a special case of hypothesis tests    
 * Download this [code](https://github.com/capprogram/2017bootcamp-general/blob/master/correlation-test-demo-tutorial.py) and this [input file](https://github.com/capprogram/2017bootcamp-general/blob/master/anscombe.txt), then uncomment and run each code block sequentially to compare the Spearman Rank and Pearson Correlation Tests. Add the code necessary to include Kendall's tau in the comparison (solution [here](https://github.com/capprogram/2017bootcamp-general/blob/master/correlation-test-demo-tutorial-filled.py)).    
 ### Plotting and Comparing Distributions    
-* [Tutorial on Histograms, Kernel Density Estimation, and Hypothesis Tests for Comparing Distributions](https://github.com/capprogram/2017bootcamp-general/blob/master/distributions.md)     
+* [Tutorial on Distributions (Histograms, KDE, Distribution Comparison Hypothesis Tests)](https://github.com/capprogram/2017bootcamp-general/blob/master/distributions.md)     
 ___
 
