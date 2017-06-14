@@ -45,9 +45,11 @@ Emacs is the primary alternative to vi and there are long arguments about which 
 ### Plotting and Comparing Distributions    
 * [Tutorial on Distributions (Histograms, KDE, Distribution Comparison Hypothesis Tests)](https://github.com/capprogram/2017bootcamp-general/blob/master/distributions.md)     
 ### Fitting Models    
-This is a complicated topic (!) and we'll take it one step at a time. Most people are vaguely familiar with frequentist methods for fitting functions to data, but haven't really thought deeply about them. We'll dig into these first, then look at how Bayesian methods differ.    
+This is a complicated topic (!) and we'll take it one step at a time. Most people are vaguely familiar with frequentist methods for fitting functions to data, but haven't really thought deeply about them. We'll dig into frequentist methods first and come back to Bayesian methods later.    
 * Review these [slides on chi-squared values and maximum likelihood fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/BasicStatsIII_1.pdf) and Sections 4.2 and 4.3 of the textbook     
 * Scientists often describe fitting as "minimizing Chi-Squared" and use the "reduced Chi-Squared" (the minimized value of Chi-Squared normalized by the number of degrees of freedom) as an estimate of goodness of fit, but to a statistician, Chi-Squared describes a _probability distribution_. To learn to think about Chi-Squared more deeply, complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2017bootcamp-general/blob/master/InterpretingChi2.md), in which you will generate and fit fake data using the parameter-free function y=1/x.
 * Complete this [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/frequentist_paramfitting_tutorial.md), in which you will generate and fit fake data using the function y = slope*x + intercept.
+### Bootstrapping    
+[Tutorial on Bootstrapping](), which can be useful for all types of statistical analysis considered thus far.
 ___
 
