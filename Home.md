@@ -50,6 +50,6 @@ This is a complicated topic (!) and we'll take it one step at a time. Most peopl
 * Scientists often describe fitting as "minimizing Chi-Squared" and use the "reduced Chi-Squared" (the minimized value of Chi-Squared normalized by the number of degrees of freedom) as an estimate of goodness of fit, but to a statistician, Chi-Squared describes a _probability distribution_. To learn to think about Chi-Squared more deeply, complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2017bootcamp-general/blob/master/InterpretingChi2.md), in which you will generate and fit fake data using the parameter-free function y=1/x.
 * Complete this [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/frequentist_paramfitting_tutorial.md), in which you will generate and fit fake data using the function y = slope*x + intercept.
 ### Bootstrapping    
-[Tutorial on Bootstrapping](https://github.com/capprogram/2017bootcamp-general/blob/master/bootstrap.md), a Monte Carlo approach that can be useful for all types of statistical analysis considered thus far.
+[Tutorial on Bootstrapping](https://github.com/capprogram/2017bootcamp-general/blob/master/bootstrap.md)
 ___
 
