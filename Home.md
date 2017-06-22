@@ -52,5 +52,6 @@ This is a complicated topic (!) and we'll take it one step at a time. Most peopl
 * Everything above assumed idealized data -- real data is generally more complicated to fit, and the "best fit" is not necessarily the same as the "best prediction". You can get a taste of these issues in this [Tutorial on Realistic Line Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/fitchoices.md).
 ### Bootstrapping    
 * [Tutorial on Bootstrapping](https://github.com/capprogram/2017bootcamp-general/blob/master/bootstrap.md)
+* Repeated bootstrapping can get computationally demanding -- this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task.
 ___
 
