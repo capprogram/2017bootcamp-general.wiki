@@ -53,6 +53,8 @@ This is a complicated topic (!) and we'll take it one step at a time. Most peopl
 * This [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2017bootcamp-general/blob/master/bayesian_paramfitting_tutorial.md) is a sequel to the frequentist [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/frequentist_paramfitting_tutorial.md) above. It returns to idealized data, but modifying the likelihood function to incorporate complex errors and biases (as briefly discussed in the [Tutorial on Realistic Line Fitting](https://github.com/capprogram/2017bootcamp-general/blob/master/fitchoices.md) above) works well for both Bayesian and frequentist modeling.     
 ### Bootstrapping    
 * [Tutorial on Bootstrapping](https://github.com/capprogram/2017bootcamp-general/blob/master/bootstrap.md)
-* Repeated bootstrapping can get computationally demanding -- this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task.
+* Repeated bootstrapping can get computationally demanding -- this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task.    
+### Model Selection
+* This [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/modelselection.py) demonstrates how you would decide between a first-order or second-order polynomial fit in a dicey case. The tutorial instructions are written into the code and sample solutions are [here](https://github.com/capprogram/2017bootcamp-general/blob/master/modelselectionsolns.py).
 ___
 
