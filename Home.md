@@ -17,8 +17,8 @@ After completing the linux tutorial, you should make a directory in /afs/cas.unc
 [Linux bonus tracks](https://github.com/capprogram/2017bootcamp-general/blob/master/morelinux.md)
 
 ## Plain-Text Editing: 
-[vi installation and tutorial](https://github.com/galastrostats/general/blob/master/vi.md)     
-Even if you prefer emacs or another programming editor, you should learn the basics of vi, because you may sometimes find yourself inadvertently dumped into vi when using git or linux software.    
+[vi tutorial](https://github.com/galastrostats/general/blob/master/vi.md)     
+Even if you prefer emacs or another programming editor, you should learn the basics of vi, because you may sometimes find yourself inadvertently dumped into vi when using git or linux software. Note that vi is installed by default for Linux/Mac and comes with Git Bash for Windows (see "Git prep" above under Basics).   
 [emacs installation](https://www.gnu.org/software/emacs/download.html)     
 Emacs is the primary alternative to vi and there are long arguments about which is better. Optionally install emacs for Windows or Mac and run the built-in tutorial in the emacs help menu. (FWIW, your instructor uses emacs.)
 
